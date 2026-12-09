@@ -1,0 +1,15 @@
+{
+  "run": 1,
+  "reference": 0,
+  "expectation": "Property features should lower Brier loss.",
+  "family": "logistic",
+  "parameters": {
+    "C": 1,
+    "penalty": "l2"
+  },
+  "trials": 0,
+  "search": {},
+  "seed": 42,
+  "workers": 1,
+  "drop": []
+}

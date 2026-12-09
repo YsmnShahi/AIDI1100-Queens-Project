@@ -1,0 +1,5 @@
+/data/raw/
+/data/development.csv
+/data/holdout.csv
+__pycache__/
+/.venv/

@@ -1,0 +1,45 @@
+{
+  "model_version": "queens-catboost-v1",
+  "source_run": "5_drop_garage",
+  "pluto_version": "24v2",
+  "training_period": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "holdout_period": [
+    "2025-07-01",
+    "2025-12-31"
+  ],
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "parameters": {
+    "iterations": 355,
+    "depth": 5,
+    "learning_rate": 0.030427486853307414,
+    "l2_leaf_reg": 3.226870825623663
+  },
+  "seed": 42,
+  "categorical_missing": "Unknown",
+  "numeric_missing": "NaN",
+  "primary_metric": "brier_loss",
+  "evaluation_threshold": 0.5,
+  "calibration_bins": 10,
+  "psi_features": [
+    "bldgarea",
+    "lotarea",
+    "builtfar"
+  ],
+  "psi_quantiles": 5,
+  "psi_pseudocount": 0.5
+}

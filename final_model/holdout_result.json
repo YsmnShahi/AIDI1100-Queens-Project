@@ -1,0 +1,169 @@
+{
+  "status": "complete",
+  "config_sha256": "a9081e10b4cb6d18c5de8c6bd8c21139e569800f73dbb5acb9b25cd07cc30a83",
+  "holdout_rows": 4144,
+  "development_positive_share": 0.5413333333333333,
+  "holdout_positive_share": 0.5308880308880309,
+  "scores": {
+    "brier_loss": 0.1888560691462198,
+    "roc_auc": 0.7845455714552936,
+    "accuracy": 0.7051158301158301,
+    "precision": 0.7022332506203474,
+    "recall": 0.7718181818181818,
+    "f1": 0.7353832828064097
+  },
+  "reliability": [
+    {
+      "mean_probability": 0.06698864850051432,
+      "observed_share": 0.045454545454545456
+    },
+    {
+      "mean_probability": 0.15329415114808842,
+      "observed_share": 0.15333333333333332
+    },
+    {
+      "mean_probability": 0.25046380066776397,
+      "observed_share": 0.28700906344410876
+    },
+    {
+      "mean_probability": 0.35163965410132114,
+      "observed_share": 0.335
+    },
+    {
+      "mean_probability": 0.4513188673563142,
+      "observed_share": 0.42196531791907516
+    },
+    {
+      "mean_probability": 0.5493887271373721,
+      "observed_share": 0.49480968858131485
+    },
+    {
+      "mean_probability": 0.6518892730853295,
+      "observed_share": 0.6374745417515275
+    },
+    {
+      "mean_probability": 0.7523532399491962,
+      "observed_share": 0.7511177347242921
+    },
+    {
+      "mean_probability": 0.8391146024895706,
+      "observed_share": 0.8702791461412152
+    },
+    {
+      "mean_probability": 0.9293725156674167,
+      "observed_share": 0.9420289855072463
+    }
+  ],
+  "drift": {
+    "numeric": {
+      "bldgarea": {
+        "psi": 0.0021082672568852197,
+        "development_bin_counts": [
+          733,
+          760,
+          747,
+          743,
+          750,
+          17
+        ],
+        "holdout_bin_counts": [
+          818,
+          861,
+          781,
+          876,
+          792,
+          16
+        ]
+      },
+      "lotarea": {
+        "psi": 0.001729532044751578,
+        "development_bin_counts": [
+          573,
+          817,
+          860,
+          346,
+          1154,
+          0
+        ],
+        "holdout_bin_counts": [
+          636,
+          841,
+          942,
+          396,
+          1329,
+          0
+        ]
+      },
+      "builtfar": {
+        "psi": 0.0010247267264206022,
+        "development_bin_counts": [
+          734,
+          737,
+          769,
+          737,
+          773,
+          0
+        ],
+        "holdout_bin_counts": [
+          811,
+          840,
+          883,
+          780,
+          830,
+          0
+        ]
+      }
+    },
+    "missing_rates": {
+      "zipcode": {
+        "development": 0.0,
+        "holdout": 0.0
+      },
+      "lotarea": {
+        "development": 0.0,
+        "holdout": 0.0
+      },
+      "bldgarea": {
+        "development": 0.004533333333333334,
+        "holdout": 0.003861003861003861
+      },
+      "resarea_per_unit": {
+        "development": 0.008,
+        "holdout": 0.0065154440154440154
+      },
+      "bldgclass": {
+        "development": 0.0,
+        "holdout": 0.0
+      },
+      "proxcode": {
+        "development": 0.0144,
+        "holdout": 0.012548262548262547
+      },
+      "numfloors": {
+        "development": 0.005333333333333333,
+        "holdout": 0.004826254826254826
+      },
+      "unitsres": {
+        "development": 0.004533333333333334,
+        "holdout": 0.004102316602316602
+      },
+      "building_age": {
+        "development": 0.004533333333333334,
+        "holdout": 0.004343629343629344
+      },
+      "years_since_alteration": {
+        "development": 0.9352,
+        "holdout": 0.9396718146718147
+      },
+      "builtfar": {
+        "development": 0.0,
+        "holdout": 0.0
+      }
+    },
+    "unseen_category_rows": {
+      "zipcode": 0,
+      "bldgclass": 5,
+      "proxcode": 0
+    }
+  }
+}

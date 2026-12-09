@@ -1,0 +1,72 @@
+{
+  "run": 0,
+  "reference": null,
+  "expectation": "Establish the Brier score to beat.",
+  "family": "dummy",
+  "parameters": {},
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "garagearea",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "mean_brier": 0.24768859386425682,
+  "folds": [
+    {
+      "month": "2025-04",
+      "train_rows": 1820,
+      "train_positives": 968,
+      "validation_rows": 629,
+      "validation_positives": 347,
+      "brier": 0.24772236865320255,
+      "roc_auc": 0.5,
+      "accuracy": 0.5516693163751988,
+      "precision": 0.5516693163751988,
+      "recall": 1.0,
+      "f1": 0.7110655737704918
+    },
+    {
+      "month": "2025-05",
+      "train_rows": 2449,
+      "train_positives": 1315,
+      "validation_rows": 662,
+      "validation_positives": 364,
+      "brier": 0.24768136611012367,
+      "roc_auc": 0.5,
+      "accuracy": 0.5498489425981873,
+      "precision": 0.5498489425981873,
+      "recall": 1.0,
+      "f1": 0.7095516569200779
+    },
+    {
+      "month": "2025-06",
+      "train_rows": 3111,
+      "train_positives": 1679,
+      "validation_rows": 639,
+      "validation_positives": 351,
+      "brier": 0.2476620468294443,
+      "roc_auc": 0.5,
+      "accuracy": 0.5492957746478874,
+      "precision": 0.5492957746478874,
+      "recall": 1.0,
+      "f1": 0.7090909090909091
+    }
+  ],
+  "permutation_brier_increase": {},
+  "tuning_trials": [],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

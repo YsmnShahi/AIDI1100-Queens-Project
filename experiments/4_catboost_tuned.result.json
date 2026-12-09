@@ -1,0 +1,271 @@
+{
+  "run": 4,
+  "reference": 2,
+  "expectation": "Tuning may improve Brier loss if the fixed settings fit poorly.",
+  "family": "catboost",
+  "parameters": {
+    "iterations": 355,
+    "depth": 5,
+    "learning_rate": 0.030427486853307414,
+    "l2_leaf_reg": 3.226870825623663
+  },
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "garagearea",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "mean_brier": 0.19015148187386824,
+  "folds": [
+    {
+      "month": "2025-04",
+      "train_rows": 1820,
+      "train_positives": 968,
+      "validation_rows": 629,
+      "validation_positives": 347,
+      "brier": 0.19204357467029803,
+      "roc_auc": 0.7713992274204426,
+      "accuracy": 0.6947535771065183,
+      "precision": 0.7158774373259053,
+      "recall": 0.7406340057636888,
+      "f1": 0.7280453257790368
+    },
+    {
+      "month": "2025-05",
+      "train_rows": 2449,
+      "train_positives": 1315,
+      "validation_rows": 662,
+      "validation_positives": 364,
+      "brier": 0.18309787849988712,
+      "roc_auc": 0.7941081569437274,
+      "accuracy": 0.7099697885196374,
+      "precision": 0.7311827956989247,
+      "recall": 0.7472527472527473,
+      "f1": 0.7391304347826086
+    },
+    {
+      "month": "2025-06",
+      "train_rows": 3111,
+      "train_positives": 1679,
+      "validation_rows": 639,
+      "validation_positives": 351,
+      "brier": 0.1953129924514196,
+      "roc_auc": 0.7649671573282684,
+      "accuracy": 0.701095461658842,
+      "precision": 0.7285714285714285,
+      "recall": 0.7264957264957265,
+      "f1": 0.7275320970042796
+    }
+  ],
+  "permutation_brier_increase": {
+    "zipcode": 0.005228394389225069,
+    "lotarea": 0.012509340942843223,
+    "bldgarea": 0.037433494838716025,
+    "resarea_per_unit": 0.0026012709388266828,
+    "bldgclass": 0.012358051707169616,
+    "proxcode": 0.0028326452574800945,
+    "numfloors": 0.000925911320813096,
+    "unitsres": 0.0011525507717379405,
+    "garagearea": -1.0983397788879208e-05,
+    "building_age": 0.0009524685090503655,
+    "years_since_alteration": 0.00012688276286074534,
+    "builtfar": 0.00046659932394937194
+  },
+  "tuning_trials": [
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 498,
+        "l2_leaf_reg": 1.7324238895039272,
+        "learning_rate": 0.1204262037029521
+      },
+      "mean_brier": 0.20524962035142713
+    },
+    {
+      "settings": {
+        "depth": 7,
+        "iterations": 252,
+        "l2_leaf_reg": 3.8022597701242757,
+        "learning_rate": 0.02517705400593095
+      },
+      "mean_brier": 0.19067801542179505
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 237,
+        "l2_leaf_reg": 2.717470967305829,
+        "learning_rate": 0.027790528988522068
+      },
+      "mean_brier": 0.19094188366005194
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 299,
+        "l2_leaf_reg": 1.1841130198891343,
+        "learning_rate": 0.10544567419342876
+      },
+      "mean_brier": 0.19501298675085055
+    },
+    {
+      "settings": {
+        "depth": 4,
+        "iterations": 341,
+        "l2_leaf_reg": 19.538760104164044,
+        "learning_rate": 0.0828917875602605
+      },
+      "mean_brier": 0.19218335061264347
+    },
+    {
+      "settings": {
+        "depth": 4,
+        "iterations": 171,
+        "l2_leaf_reg": 1.0213944061855214,
+        "learning_rate": 0.02109076927540637
+      },
+      "mean_brier": 0.19600013759230636
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 208,
+        "l2_leaf_reg": 3.3130738627811245,
+        "learning_rate": 0.02226874072845983
+      },
+      "mean_brier": 0.1923536449262432
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 420,
+        "l2_leaf_reg": 3.920673972242136,
+        "learning_rate": 0.12195678219063029
+      },
+      "mean_brier": 0.19879112731018145
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 513,
+        "l2_leaf_reg": 4.666963767236923,
+        "learning_rate": 0.07824283257099392
+      },
+      "mean_brier": 0.1933908023557119
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 456,
+        "l2_leaf_reg": 7.67539109585377,
+        "learning_rate": 0.05643249446219064
+      },
+      "mean_brier": 0.19263568061099326
+    },
+    {
+      "settings": {
+        "depth": 4,
+        "iterations": 537,
+        "l2_leaf_reg": 16.820261606177922,
+        "learning_rate": 0.07316749954053857
+      },
+      "mean_brier": 0.19333016911886017
+    },
+    {
+      "settings": {
+        "depth": 4,
+        "iterations": 414,
+        "l2_leaf_reg": 1.0489929587681026,
+        "learning_rate": 0.03403484846276733
+      },
+      "mean_brier": 0.19156297429987731
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 516,
+        "l2_leaf_reg": 7.7436610115988405,
+        "learning_rate": 0.08147542854470236
+      },
+      "mean_brier": 0.19367011692444844
+    },
+    {
+      "settings": {
+        "depth": 5,
+        "iterations": 355,
+        "l2_leaf_reg": 3.226870825623663,
+        "learning_rate": 0.030427486853307414
+      },
+      "mean_brier": 0.19015148187386824
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 151,
+        "l2_leaf_reg": 3.573884768117847,
+        "learning_rate": 0.032282834414471114
+      },
+      "mean_brier": 0.19372927368345338
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 459,
+        "l2_leaf_reg": 1.0983469104801167,
+        "learning_rate": 0.13909604136253803
+      },
+      "mean_brier": 0.2128447479454301
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 311,
+        "l2_leaf_reg": 3.266647778477944,
+        "learning_rate": 0.16892302946476465
+      },
+      "mean_brier": 0.20413404631332746
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 339,
+        "l2_leaf_reg": 2.6501137707458966,
+        "learning_rate": 0.048944881947980225
+      },
+      "mean_brier": 0.192855244091905
+    },
+    {
+      "settings": {
+        "depth": 4,
+        "iterations": 516,
+        "l2_leaf_reg": 11.973258472758717,
+        "learning_rate": 0.04547611147126364
+      },
+      "mean_brier": 0.19157941588964036
+    },
+    {
+      "settings": {
+        "depth": 6,
+        "iterations": 337,
+        "l2_leaf_reg": 5.0823419597214565,
+        "learning_rate": 0.02766649995043992
+      },
+      "mean_brier": 0.19023734064348938
+    }
+  ],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

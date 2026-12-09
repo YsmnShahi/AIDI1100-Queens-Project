@@ -1,0 +1,90 @@
+{
+  "run": 2,
+  "reference": 1,
+  "expectation": "Nonlinear effects and interactions may improve Brier loss.",
+  "family": "catboost",
+  "parameters": {
+    "iterations": 300,
+    "depth": 5,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3
+  },
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "garagearea",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "mean_brier": 0.19052865956106568,
+  "folds": [
+    {
+      "month": "2025-04",
+      "train_rows": 1820,
+      "train_positives": 968,
+      "validation_rows": 629,
+      "validation_positives": 347,
+      "brier": 0.19317477067088898,
+      "roc_auc": 0.7685889181842336,
+      "accuracy": 0.6915739268680445,
+      "precision": 0.7119113573407202,
+      "recall": 0.7406340057636888,
+      "f1": 0.7259887005649718
+    },
+    {
+      "month": "2025-05",
+      "train_rows": 2449,
+      "train_positives": 1315,
+      "validation_rows": 662,
+      "validation_positives": 364,
+      "brier": 0.1840977094332923,
+      "roc_auc": 0.7904205693635225,
+      "accuracy": 0.702416918429003,
+      "precision": 0.7287671232876712,
+      "recall": 0.7307692307692307,
+      "f1": 0.7297668038408779
+    },
+    {
+      "month": "2025-06",
+      "train_rows": 3111,
+      "train_positives": 1679,
+      "validation_rows": 639,
+      "validation_positives": 351,
+      "brier": 0.1943134985790158,
+      "roc_auc": 0.766025641025641,
+      "accuracy": 0.6885758998435054,
+      "precision": 0.7183908045977011,
+      "recall": 0.7122507122507122,
+      "f1": 0.7153075822603719
+    }
+  ],
+  "permutation_brier_increase": {
+    "zipcode": 0.006286349211815448,
+    "lotarea": 0.01116786925178081,
+    "bldgarea": 0.040905963298649387,
+    "resarea_per_unit": 0.0033018043923372484,
+    "bldgclass": 0.012896918657024761,
+    "proxcode": 0.003142765504696715,
+    "numfloors": 0.0007027673183259956,
+    "unitsres": 0.0011699158883592207,
+    "garagearea": -1.7147073725117442e-05,
+    "building_age": 0.0017681216953637632,
+    "years_since_alteration": 0.00013560778248136726,
+    "builtfar": 0.0008773995486909621
+  },
+  "tuning_trials": [],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

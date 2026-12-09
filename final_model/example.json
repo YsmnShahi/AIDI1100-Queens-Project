@@ -1,0 +1,34 @@
+{
+  "bbl": "4031820022",
+  "address": "91-11 68 AVENUE",
+  "sale_date": "2025-06-15",
+  "raw_lot": {
+    "zipcode": "11375",
+    "lotarea": "2000",
+    "bldgarea": "1580",
+    "resarea": "1580",
+    "bldgclass": "A5",
+    "proxcode": "3",
+    "numfloors": "2.0000000",
+    "unitsres": "1",
+    "garagearea": "0",
+    "yearbuilt": "1940",
+    "yearalter1": "0",
+    "yearalter2": "0",
+    "builtfar": "0.79000000000"
+  },
+  "features": {
+    "zipcode": "11375",
+    "lotarea": 2000.0,
+    "bldgarea": 1580.0,
+    "resarea_per_unit": 1580.0,
+    "bldgclass": "A5",
+    "proxcode": "3",
+    "numfloors": 2.0,
+    "unitsres": 1.0,
+    "building_age": 85,
+    "years_since_alteration": null,
+    "builtfar": 0.79
+  },
+  "probability_above_median": 0.33123886371061007
+}

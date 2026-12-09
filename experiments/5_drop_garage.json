@@ -1,0 +1,14 @@
+{
+  "run": 5,
+  "reference": "best_of_1_to_4",
+  "expectation": "Brier loss should stay close because garage area has limited coverage.",
+  "family": "from_reference",
+  "parameters": {},
+  "trials": 0,
+  "search": {},
+  "seed": 42,
+  "workers": 1,
+  "drop": [
+    "garagearea"
+  ]
+}

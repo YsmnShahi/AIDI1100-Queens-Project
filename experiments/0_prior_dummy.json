@@ -1,0 +1,12 @@
+{
+  "run": 0,
+  "reference": null,
+  "expectation": "Establish the Brier score to beat.",
+  "family": "dummy",
+  "parameters": {},
+  "trials": 0,
+  "search": {},
+  "seed": 42,
+  "workers": 1,
+  "drop": []
+}

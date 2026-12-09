@@ -1,0 +1,159 @@
+{
+  "run": 3,
+  "reference": 1,
+  "expectation": "Regularization may give a small improvement.",
+  "family": "logistic",
+  "parameters": {
+    "C": 0.9846738873614566,
+    "penalty": "l1"
+  },
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "garagearea",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "mean_brier": 0.19980032489130153,
+  "folds": [
+    {
+      "month": "2025-04",
+      "train_rows": 1820,
+      "train_positives": 968,
+      "validation_rows": 629,
+      "validation_positives": 347,
+      "brier": 0.1953270099682619,
+      "roc_auc": 0.7647566783166759,
+      "accuracy": 0.6947535771065183,
+      "precision": 0.7123287671232876,
+      "recall": 0.7492795389048992,
+      "f1": 0.7303370786516854
+    },
+    {
+      "month": "2025-05",
+      "train_rows": 2449,
+      "train_positives": 1315,
+      "validation_rows": 662,
+      "validation_positives": 364,
+      "brier": 0.19994598907052913,
+      "roc_auc": 0.7513966737960026,
+      "accuracy": 0.6842900302114804,
+      "precision": 0.7055702917771883,
+      "recall": 0.7307692307692307,
+      "f1": 0.717948717948718
+    },
+    {
+      "month": "2025-06",
+      "train_rows": 3111,
+      "train_positives": 1679,
+      "validation_rows": 639,
+      "validation_positives": 351,
+      "brier": 0.20412797563511356,
+      "roc_auc": 0.7439359765748654,
+      "accuracy": 0.6932707355242567,
+      "precision": 0.7207977207977208,
+      "recall": 0.7207977207977208,
+      "f1": 0.7207977207977208
+    }
+  ],
+  "permutation_brier_increase": {
+    "zipcode": 0.0039149946538731455,
+    "lotarea": -1.1140215116450803e-05,
+    "bldgarea": 0.0005935111744749884,
+    "resarea_per_unit": 0.05263023900117105,
+    "bldgclass": 0.10733539768898637,
+    "proxcode": 0.005337799950325029,
+    "numfloors": 0.0003113475497932968,
+    "unitsres": 0.0,
+    "garagearea": 0.0,
+    "building_age": 0.0018923190952594888,
+    "years_since_alteration": -2.806831422708106e-06,
+    "builtfar": 0.0004145736810881022
+  },
+  "tuning_trials": [
+    {
+      "settings": {
+        "logisticregression__C": 0.0745934328572655,
+        "logisticregression__l1_ratio": 1
+      },
+      "mean_brier": 0.21014180784470157
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.008263688714158009,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.2178952272155039
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.9846738873614566,
+        "logisticregression__l1_ratio": 1
+      },
+      "mean_brier": 0.19980032489130153
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.16949768237884735,
+        "logisticregression__l1_ratio": 1
+      },
+      "mean_brier": 0.20286235178515458
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.0019517224641449498,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.23062930074027208
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.04661686413912769,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.2055706144803161
+    },
+    {
+      "settings": {
+        "logisticregression__C": 3.4702669886504163,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.20044215596767587
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.0019145111285710716,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.23079296007003106
+    },
+    {
+      "settings": {
+        "logisticregression__C": 14.528246637516036,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.20078890555552123
+    },
+    {
+      "settings": {
+        "logisticregression__C": 0.0010090061869151559,
+        "logisticregression__l1_ratio": 0
+      },
+      "mean_brier": 0.23598145558075356
+    }
+  ],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

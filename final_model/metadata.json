@@ -1,0 +1,71 @@
+{
+  "model_version": "queens-catboost-v1",
+  "source_run": "5_drop_garage",
+  "pluto_version": "24v2",
+  "training_period": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "holdout_period": [
+    "2025-07-01",
+    "2025-12-31"
+  ],
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "parameters": {
+    "iterations": 355,
+    "depth": 5,
+    "learning_rate": 0.030427486853307414,
+    "l2_leaf_reg": 3.226870825623663
+  },
+  "seed": 42,
+  "categorical_missing": "Unknown",
+  "numeric_missing": "NaN",
+  "primary_metric": "brier_loss",
+  "evaluation_threshold": 0.5,
+  "positive_class": 1,
+  "threshold_rule": "Predict class 1 when its probability is at least the evaluation threshold.",
+  "calibration_bins": 10,
+  "psi_features": [
+    "bldgarea",
+    "lotarea",
+    "builtfar"
+  ],
+  "psi_quantiles": 5,
+  "psi_pseudocount": 0.5,
+  "training_rows": 3750,
+  "catboost_version": "1.2.10",
+  "frozen_config_sha256": "a9081e10b4cb6d18c5de8c6bd8c21139e569800f73dbb5acb9b25cd07cc30a83",
+  "model_sha256": "4c44f86426225a3fc531e619d472a5259c0ad565a7bb4384806a97b47a6b6a6a",
+  "psi_internal_edges": {
+    "bldgarea": [
+      1216.0,
+      1451.8000000000002,
+      1766.3999999999996,
+      2288.0
+    ],
+    "lotarea": [
+      2000.0,
+      2500.0,
+      3215.200000000001,
+      4000.0
+    ],
+    "builtfar": [
+      0.36,
+      0.5,
+      0.64,
+      0.84
+    ]
+  }
+}

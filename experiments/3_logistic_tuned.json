@@ -1,0 +1,24 @@
+{
+  "run": 3,
+  "reference": 1,
+  "expectation": "Regularization may give a small improvement.",
+  "family": "logistic",
+  "parameters": {
+    "C": 1,
+    "penalty": "l2"
+  },
+  "trials": 10,
+  "search": {
+    "C": [
+      0.001,
+      100
+    ],
+    "penalty": [
+      "l1",
+      "l2"
+    ]
+  },
+  "seed": 42,
+  "workers": 1,
+  "drop": []
+}

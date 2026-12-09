@@ -1,0 +1,88 @@
+{
+  "run": 5,
+  "reference": 4,
+  "expectation": "Brier loss should stay close because garage area has limited coverage.",
+  "family": "catboost",
+  "parameters": {
+    "iterations": 355,
+    "depth": 5,
+    "learning_rate": 0.030427486853307414,
+    "l2_leaf_reg": 3.226870825623663
+  },
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "resarea_per_unit",
+    "bldgclass",
+    "proxcode",
+    "numfloors",
+    "unitsres",
+    "building_age",
+    "years_since_alteration",
+    "builtfar"
+  ],
+  "mean_brier": 0.19017300807281898,
+  "folds": [
+    {
+      "month": "2025-04",
+      "train_rows": 1820,
+      "train_positives": 968,
+      "validation_rows": 629,
+      "validation_positives": 347,
+      "brier": 0.19152898960646858,
+      "roc_auc": 0.7724415966644183,
+      "accuracy": 0.6883942766295708,
+      "precision": 0.7103064066852368,
+      "recall": 0.7348703170028819,
+      "f1": 0.7223796033994334
+    },
+    {
+      "month": "2025-05",
+      "train_rows": 2449,
+      "train_positives": 1315,
+      "validation_rows": 662,
+      "validation_positives": 364,
+      "brier": 0.18337038934014174,
+      "roc_auc": 0.7925824175824177,
+      "accuracy": 0.7069486404833837,
+      "precision": 0.7297297297297297,
+      "recall": 0.7417582417582418,
+      "f1": 0.7356948228882834
+    },
+    {
+      "month": "2025-06",
+      "train_rows": 3111,
+      "train_positives": 1679,
+      "validation_rows": 639,
+      "validation_positives": 351,
+      "brier": 0.19561964527184658,
+      "roc_auc": 0.7638196422918646,
+      "accuracy": 0.701095461658842,
+      "precision": 0.7285714285714285,
+      "recall": 0.7264957264957265,
+      "f1": 0.7275320970042796
+    }
+  ],
+  "permutation_brier_increase": {
+    "zipcode": 0.005099100374479622,
+    "lotarea": 0.012018845508901338,
+    "bldgarea": 0.0393754789505145,
+    "resarea_per_unit": 0.0022757250295528404,
+    "bldgclass": 0.01129052132744023,
+    "proxcode": 0.00273925865120254,
+    "numfloors": 0.0011446470851868378,
+    "unitsres": 0.0011630982354463783,
+    "building_age": 0.0012404560755205278,
+    "years_since_alteration": 0.00011429351520251634,
+    "builtfar": 0.0006722358057865029
+  },
+  "tuning_trials": [],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

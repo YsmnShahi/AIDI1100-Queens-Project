@@ -1,0 +1,17 @@
+{
+  "run": 2,
+  "reference": 1,
+  "expectation": "Nonlinear effects and interactions may improve Brier loss.",
+  "family": "catboost",
+  "parameters": {
+    "iterations": 300,
+    "depth": 5,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3
+  },
+  "trials": 0,
+  "search": {},
+  "seed": 42,
+  "workers": 1,
+  "drop": []
+}
