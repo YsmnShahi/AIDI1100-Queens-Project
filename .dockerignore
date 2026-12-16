@@ -1,0 +1,18 @@
+# Send only the files required by the prediction service.
+**
+!requirements.txt
+!main.py
+!inference.py
+!features.py
+!finalize_model.py
+!run_experiment.py
+!build_training_data.py
+!final_model/
+final_model/**
+!final_model/model.cbm
+!final_model/metadata.json
+!data/
+data/**
+!data/processed/
+data/processed/**
+!data/processed/queens_lots.csv

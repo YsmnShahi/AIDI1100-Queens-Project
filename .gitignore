@@ -3,3 +3,7 @@
 /data/holdout.csv
 __pycache__/
 /.venv/
+/step8-context.tar
+/data/processed/rejects.csv
+/data/test_negative_area/queens_lots.csv
+/data/test_negative_area/rejects.csv
